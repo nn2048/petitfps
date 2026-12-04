@@ -1,1 +1,1 @@
-{"versionCode": 14, "versionName": "0.3.1", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1. 修复隐私问题：不再内置测试机的设备指纹和他人账号数据\n2. 每次生成的补丁包使用随机设备 ID，避免大量设备共用同一指纹\n3. 已验证：恢复后游戏正常、帧率 60 帧、账号一键登录"}
+{"versionCode": 15, "versionName": "0.3.2", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1. 修正错误提示：非小米手机没 root 时，不再误报“不是小米系统”，而是明确提示需要在 root 管理器里授权\n2. 状态栏按机型区分 Root 是否必需\n3. 无障碍模式在非小米机型上直接引导改用 Root 模式"}
