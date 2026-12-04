@@ -1,1 +1,1 @@
-{"versionCode": 14, "versionName": "0.3.1", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "更新的跳转测试"}
+{"versionCode": 13, "versionName": "0.3.0", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1. 检查更新加入 GitHub API 直连，避免 CDN 旧缓存\n2. 多源并发，取版本号最大者\n3. 界面按钮分组与文案优化"}
