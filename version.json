@@ -1,6 +1,6 @@
 {
   "versionCode": 9,
-  "versionName": "0.3.0",
+  "versionName": "0.2.6",
   "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv",
-  "notes": "测试更新弹窗"
+  "notes": "1. 检查更新支持多镜像并发，速度更快\n2. 修复 jsDelivr 缓存导致看不到新版的问题\n3. 界面按钮重新分组，文案更清楚"
 }
