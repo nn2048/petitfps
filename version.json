@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "0.2.7", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1. 检查更新改为多源并发 + 短窗口择优，避免缓存导致漏更新\n2. 界面按钮分组与文案优化\n3. 移除无用依赖"}
+{"versionCode": 11, "versionName": "0.2.8", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "这是一次更新跳转测试"}
