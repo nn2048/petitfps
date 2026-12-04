@@ -1,0 +1,6 @@
+{
+  "versionCode": 7,
+  "versionName": "0.2.4",
+  "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv",
+  "notes": "1. 按钮文案更清楚：无障碍方式注明须先开启无障碍\n2. 手动方式注明跟着教程走即可\n3. 移除无用的 Shizuku 依赖\n4. 新增启动时自动检查更新（默认开启，可关闭）"
+}
