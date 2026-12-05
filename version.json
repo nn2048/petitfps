@@ -1,1 +1,1 @@
-{"versionCode": 24, "versionName": "0.4.1", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1. 修复 Root 模式找不到游戏设置文件的问题（部分机型 root 命名空间看不到其他应用目录，改用 /proc/1/root 访问）\n2. 按钮文案改为「① 一键解锁（ROOT，须先在后台运行游戏）」\n3. 移除弹窗提示，全部改为界面文字说明\n4. 非小米机型未授权 root 时会明确提示去管理器授权，不再误报“不是小米系统”"}
+{"versionCode": 25, "versionName": "0.5.0", "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv", "notes": "1、新增「改包版」方案：非小米手机也能免 root 解锁 60/120 帧 + 高清渲染\n2、改包版共四套，已上传网盘「四版」目录，选一个安装即可\n3、小米用户仍建议用本 App 的备份方案，无需换包\n4、四版签名一致，可互相覆盖安装，游戏数据保留"}
